@@ -55,6 +55,9 @@ export function renderLesson(el, id) {
       <div class="btn-row">
         <a class="btn" href="#/cards/${lesson.id}">🃏 Flashcards</a>
         <a class="btn" href="#/quiz/${lesson.id}">✅ Quiz</a>
+        <a class="btn" href="#/speak/${lesson.id}">🎤 Speak</a>
+        ${lesson.id === 'verbs' || lesson.id === 'pronouns' ? '<a class="btn" href="#/verbs">⚡ Verb trainer</a>' : ''}
+        ${lesson.id.startsWith('numbers') ? '<a class="btn" href="#/numbers">🔢 Number trainer</a>' : ''}
       </div>
       <button class="btn primary wide" id="mark-done" ${done ? 'disabled' : ''}>${done ? '✓ Lesson complete' : 'Mark lesson complete'}</button>
     </section>

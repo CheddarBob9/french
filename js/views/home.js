@@ -58,6 +58,8 @@ export function renderHome(el) {
       <a class="tile" href="#/cards"><span>🃏</span>Flashcards</a>
       <a class="tile" href="#/quiz"><span>✅</span>Quizzes</a>
       <a class="tile" href="#/numbers"><span>🔢</span>Number trainer</a>
+      <a class="tile" href="#/verbs"><span>⚡</span>Verb trainer</a>
+      <a class="tile" href="#/speak"><span>🎤</span>Speaking</a>
       <a class="tile" href="#/listen"><span>🎧</span>Listening drill</a>
       <a class="tile" href="#/phrases"><span>🔎</span>Phrasebook</a>
     </div>

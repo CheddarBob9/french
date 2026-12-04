@@ -7,6 +7,8 @@ import { renderQuizMenu, renderQuiz, renderListen } from './views/quiz.js';
 import { renderNumbers } from './views/numbers.js';
 import { renderPhrases } from './views/phrases.js';
 import { renderSettings } from './views/settings.js';
+import { renderVerbs } from './views/verbs.js';
+import { renderSpeakMenu, renderSpeak } from './views/speak.js';
 
 const main = document.getElementById('main');
 
@@ -22,6 +24,9 @@ const routes = [
   [/^listen\/dictation$/, () => renderListen(main, 'dictation'), 'quiz'],
   [/^listen\/(listen|dictation)\/([\w-]+)$/, (m) => renderQuiz(main, m[2], m[1]), 'quiz'],
   [/^numbers$/, () => renderNumbers(main), 'more'],
+  [/^verbs$/, () => renderVerbs(main), 'more'],
+  [/^speak$/, () => renderSpeakMenu(main), 'more'],
+  [/^speak\/([\w-]+)$/, (m) => renderSpeak(main, m[1]), 'more'],
   [/^phrases$/, () => renderPhrases(main), 'more'],
   [/^settings$/, () => renderSettings(main), 'more'],
   [/^more$/, () => renderMore(), 'more'],
@@ -48,6 +53,8 @@ function renderMore() {
     <h1>More</h1>
     <div class="deck-list">
       <a class="deck-row" href="#/numbers"><span class="deck-icon">🔢</span><span class="deck-title">Number trainer</span></a>
+      <a class="deck-row" href="#/verbs"><span class="deck-icon">⚡</span><span class="deck-title">Verb trainer</span></a>
+      <a class="deck-row" href="#/speak"><span class="deck-icon">🎤</span><span class="deck-title">Speaking practice</span></a>
       <a class="deck-row" href="#/listen"><span class="deck-icon">🎧</span><span class="deck-title">Listening drill</span></a>
       <a class="deck-row" href="#/listen/dictation"><span class="deck-icon">✍️</span><span class="deck-title">Dictation</span></a>
       <a class="deck-row" href="#/phrases"><span class="deck-icon">🔎</span><span class="deck-title">Phrasebook &amp; search</span></a>

@@ -132,7 +132,7 @@ export function renderQuiz(el, key, mode = 'mixed') {
     } else {
       const input = $('#answer', el);
       input.focus();
-      const answers = [item.fr, ...(item.alt || [])];
+      const answers = [item.fr, ...(item.alt || []), ...(item.say ? [item.say] : [])];
       $('#type-form', el).addEventListener('submit', (e) => {
         e.preventDefault();
         if (input.disabled || !input.value.trim()) return;
